@@ -1,0 +1,8 @@
+Flask
+pillow
+torch
+torchvision
+transformers
+pandas
+datasets
+scikit-learn
